@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cybersecurity</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>CYBERSECURITY</h1>
+    <H3><p>What is cybersecurity all about? </p></H3>
+    <p>Cybersecurity is the practice of protecting systems, networks, and programs from digital attacks. These cyberattacks are usually aimed at accessing, changing, or destroying sensitive information; extorting money from users through ransomware; or interrupting normal </p>
+
+
+<main class="container">
+
+  
+
+    <!-- Topics Studied in HCI -->
+    <section class="topics">
+        <button class="toggle-button" onclick="toggleTopics()">🧠 Why is Cybersecurity Important?</button>
+        <ul id="topics-list" style="display: none;">
+            <LI><STROng>Protects sensitive data (personal, financial, business)</STROng></LI>
+            <LI><STROng>Prevents cyber attacks (e.g., ransomware, phishing, DDoS)</STROng></LI>
+            <LI><STROng>Ensures business continuity</STROng></LI>
+            <LI><STROng>Safeguards national security and critical infrastructure</STROng></LI>
+            <LI><STROng>Builds trust in technology systems</STROng></LI>
+
+        </ul>
+    </section>
+
+    <!-- Benefits of HCI -->
+    <section class="benefits">
+        <button class="toggle-button" onclick="toggleBenefits()">💣 Common Cyber Threats</button>
+        <ul id="benefits-list" style="display: none;">
+        <li><strong>Phishing</strong></li>
+        <p>Fake emails or messages tricking users into giving away data</p>
+            <li><strong>Ransomware</strong></li>
+        <p>Malware that encrypts files and demands payment to unlock them</p>
+        <li><strong>Malware</strong></li>
+        <p>Malicious software designed to damage or disrupt systems</p>
+            <li><strong>DDoS (Distributed Denial of Service)</strong></li>
+        <p>Overwhelms a server, making it unavailable</p>
+        <li><strong>Man-in-the-Middle (MITM)</strong></li>
+        <p>Intercepts communication between two parties</p>
+            <li><strong>Zero-day Exploit</strong></li>
+        <p>Targets unknown vulnerabilities in software</p>
+        </ul>
+        <section>
+        <section class="key areaa">
+        <button class="toggle-button" onclick="toggleareaa()">🛡️ Key Areas of Cybersecurity</button>
+        <ul id="key areaa" style="display: none;">
+            
+        <p>
+             Network Security – Protecting internal networks from intrusions
+
+            Application Security – Keeping software secure from threats
+
+            Information Security – Protecting data integrity and privacy
+
+            Cloud Security – Securing data stored online (e.g., AWS, Azure)
+
+            Endpoint Security – Securing devices like phones, laptops, etc.
+
+            Operational Security – Protecting processes and access controls
+
+            Disaster Recovery & Business Continuity – Handling breaches and restoring operation
+        </p>
+
+            
+        </ul>
+    </section>
+
+</main>
+
+
+
+<script>
+    function toggleTopics() {
+        const list = document.getElementById('topics-list');
+        list.style.display = list.style.display === 'none' ? 'block' : 'none';
+    }
+
+    function toggleBenefits() {
+        const list = document.getElementById('benefits-list');
+        list.style.display = list.style.display === 'none' ? 'block' : 'none';
+        
+    }
+    function toggleareaa() {
+        const list = document.getElementById('keyareaa');
+        list.style.display = list.style.display === 'none' ? 'block' : 'none';
+        
+    }
+</script>
+
+</body>
+</html>
